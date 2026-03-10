@@ -1,0 +1,10 @@
+# Starknet deployment configuration
+#
+# Ekubo Starknet addresses from
+# https://docs.ekubo.org/integration-guides/reference/starknet-contracts
+
+[mainnet]
+rpc_url = "${SN_MAINNET_RPC_URL}"
+ekubo_core = "0x05dd3d2f4429af886cd1a3b08289dbcea99a294197e9eb43b0e0325b4b"
+strk_token = "0x04718f5a0fc34cc1af16a1cdee98ffb20c31f5cd61d6ab07201858f4287c938d"
+eth_token = "0x049d36570d4e46f48e99674bd3fcc84644ddd6b96f7c741b1562b82f9e004dc7"
